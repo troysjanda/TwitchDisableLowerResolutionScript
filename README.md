@@ -1,5 +1,7 @@
-Do this first (about:config):
+Userscript to disable the lower resolution when tab not on focus on Twitch.
 
-Go to about:config and accept the warning.
-Search media.suspend-bkgnd-video.enabled and set it to false.
-Optionally, media.suspend-bkgnd-video.delay-ms controls how long Firefox waits before suspending (default 10000). Raising it is a softer alternative to disabling.
+Firefox specific, Do this first (about:config):
+
+In about:config.
+Do a search for "media.suspend-bkgnd-video.enabled" and set it to false.
+Optionally, "media.suspend-bkgnd-video.delay-ms" controls how long Firefox waits before suspending tab (default 10000). Raising it is a softer alternative to disabling.
